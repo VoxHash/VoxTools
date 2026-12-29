@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- `voxtools run [plugin] [operation] [args...] [--json]`: run read-only `files`, `crypto`, and `devtools` operations from the CLI. `--json` prints one `{"ok", "data"}` object, and failures return `{"ok": false, "class", "reason", "next"}` with exit codes 1/2 (agent-native CLI pattern from HKUDS/CLI-Anything and goodnight000/api-anything)
+
 ## [0.2.2] - 2026-10-05
 
 ### Changed
